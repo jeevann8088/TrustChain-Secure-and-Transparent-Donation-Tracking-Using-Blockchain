@@ -1,0 +1,16 @@
+{
+    "devDependencies":  {
+                            "@nomicfoundation/hardhat-toolbox":  "^5.0.0",
+                            "hardhat":  "^2.22.18"
+                        },
+    "dependencies":  {
+                         "react":  "^18.3.1",
+                         "react-dom":  "^18.3.1"
+                     },
+    "scripts":  {
+                    "compile":  "hardhat compile",
+                    "test":  "hardhat test",
+                    "node":  "hardhat node",
+                    "deploy:local":  "hardhat run scripts/deploy.js --network localhost"
+                }
+}
